@@ -1,0 +1,12 @@
+# Ignore Python virtual environments and local environment files
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+backend/.env
+node_modules/
+.DS_Store
+build/
